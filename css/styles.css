@@ -143,6 +143,13 @@ html[data-theme="dark"] .btn.primary { color: #14141a; }
 #download .warn { max-width: none; }
 .reqs { list-style: none; display: flex; gap: 8px; flex-wrap: wrap; padding: 0; margin: 14px 0; }
 .reqs li { font-size: 13px; color: var(--muted); border: 1px dashed var(--border); border-radius: 8px; padding: 2px 12px; }
+.install { margin: 18px 0; }
+.install h3 { margin: 16px 0 4px; font-size: 16px; }
+.install p { margin: 0 0 8px; color: var(--muted); font-size: 14px; }
+.install pre { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; overflow-x: auto; }
+.install code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+.install p code { background: var(--accent-soft); color: var(--accent); border-radius: 6px; padding: 1px 6px; }
+.install a { color: var(--accent); font-weight: 600; text-decoration: none; }
 footer {
   border-top: 1px solid var(--border); color: var(--muted);
   display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;

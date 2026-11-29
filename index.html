@@ -2,24 +2,24 @@
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
-  <title>Gumicord — Discord, much more you</title>
+  <title>GumiCord — Discord, much more you</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Gumicord is a customizable Discord client with themes and plugins. Windows, macOS, Linux, Android and iOS supported.">
-  <link rel="canonical" href="https://gumicord.github.io/">
-  <link rel="alternate" hreflang="en" href="https://gumicord.github.io/">
-  <link rel="alternate" hreflang="ja" href="https://gumicord.github.io/ja/">
-  <link rel="alternate" hreflang="x-default" href="https://gumicord.github.io/">
+  <meta name="description" content="GumiCord is a customizable Discord client with themes and plugins. Windows, macOS, Linux, Android and iOS supported.">
+  <link rel="canonical" href="https://gumi.azswkhn.f5.si/">
+  <link rel="alternate" hreflang="en" href="https://gumi.azswkhn.f5.si/">
+  <link rel="alternate" hreflang="ja" href="https://gumi.azswkhn.f5.si/ja/">
+  <link rel="alternate" hreflang="x-default" href="https://gumi.azswkhn.f5.si/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Gumicord">
-  <meta property="og:title" content="Gumicord — Discord, much more you">
+  <meta property="og:site_name" content="GumiCord">
+  <meta property="og:title" content="GumiCord — Discord, much more you">
   <meta property="og:description" content="A Discord client you raise with themes and plugins. Windows, macOS, Linux, Android and iOS supported.">
-  <meta property="og:url" content="https://gumicord.github.io/">
-  <meta property="og:image" content="https://gumicord.github.io/assets/app-icon-desktop.png">
+  <meta property="og:url" content="https://gumi.azswkhn.f5.si/">
+  <meta property="og:image" content="https://gumi.azswkhn.f5.si/assets/app-icon-desktop.png">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Gumicord — Discord, much more you">
+  <meta name="twitter:title" content="GumiCord — Discord, much more you">
   <meta name="twitter:description" content="A Discord client you raise with themes and plugins. Windows, macOS, Linux, Android and iOS supported.">
-  <meta name="twitter:image" content="https://gumicord.github.io/assets/app-icon-desktop.png">
+  <meta name="twitter:image" content="https://gumi.azswkhn.f5.si/assets/app-icon-desktop.png">
   <meta name="theme-color" content="#7c6cf0">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="assets/app-icon-desktop.png">
@@ -30,7 +30,7 @@
   <header class="top">
     <a class="brand" href="#top">
       <img src="assets/app-icon-desktop.png" alt="" width="28" height="28">
-      <span>Gumicord</span>
+      <span>GumiCord</span>
     </a>
     <nav class="links">
       <a href="#features">Features</a>
@@ -57,10 +57,10 @@
       <div class="hero-inner">
         <div class="hero-copy">
           <p class="eyebrow">Discord, much more you</p>
-          <h1>Gumicord</h1>
+          <h1>GumiCord</h1>
           <p class="tagline">Your look, your features, your devices. Say goodbye to heavy clients and hello to light, lovely days.</p>
           <div class="cta">
-            <a class="btn primary" href="https://github.com/gumicord/gumicord-nightly/releases">Download free</a>
+            <a class="btn primary" href="#download">Download free</a>
             <a class="btn ghost" href="#features">See features</a>
           </div>
           <ul class="platforms" aria-label="Platforms">
@@ -94,29 +94,44 @@
           <p>Starts in a blink, runs buttery smooth. Comfy even on old PCs and phones.</p>
         </article>
         <article>
+          <div class="icon"><i class="bi bi-fonts"></i></div>
+          <h3>Your own font</h3>
+          <p>Pick any installed font for the whole UI, applied instantly.</p>
+        </article>
+        <article>
           <div class="icon"><i class="bi bi-devices"></i></div>
           <h3>Same everywhere</h3>
           <p>Desktop or phone, the look and feel come along.</p>
         </article>
       </div>
-      <p class="more"><a href="https://gumicord.github.io/api-docs/">Details for makers →</a></p>
+      <p class="more"><a href="https://github.com/gumicord/gumicord#readme">Details for makers →</a></p>
     </section>
 
     <section id="download" class="block">
       <h2>Download</h2>
-      <p>Development builds available. Windows, macOS, Linux, Android and iOS included. Sign in by scanning a QR code with the Discord app on your phone.</p>
+      <p>Development builds available. Windows, macOS, Linux, Android and iOS included. Pick your platform and follow the steps.</p>
       <ul class="reqs">
-        <li>Windows 10+</li><li>macOS 11+</li><li>Linux x86_64 (AppImage)</li><li>Android 7.0+</li><li>iOS 16+</li>
+        <li>Windows x86-64</li><li>macOS Apple silicon</li><li>Linux x86-64 / arm64</li><li>Android 9+</li><li>iOS</li>
       </ul>
+      <div class="install">
+        <h3>Windows</h3>
+        <p>Run <code>GumiCordSetup.exe</code> from the site, or put <code>gumicord-windows-x86_64.exe</code> and <code>phoenix-windows-x86_64.dll</code> in one folder and run the launcher.</p>
+        <h3>macOS</h3>
+        <pre><code>curl -fsSL https://gumi.azswkhn.f5.si/plugins/gumicord-macos.sh | sh</code></pre>
+        <h3>Linux</h3>
+        <pre><code>curl -fsSL https://gumi.azswkhn.f5.si/plugins/gumicord-linux.sh | sh</code></pre>
+        <h3>Android / iOS</h3>
+        <p>Build a ready-to-install APK or IPA in your browser at <a href="https://gumi.azswkhn.f5.si/">gumi.azswkhn.f5.si</a>.</p>
+      </div>
       <div class="cta">
-        <a class="btn primary" href="https://github.com/gumicord/gumicord-nightly/releases">Open releases</a>
+        <a class="btn primary" href="https://github.com/gumicord/gumicord/releases">Open releases</a>
       </div>
       <p class="warn small">Third-party clients break Discord's terms of service and can cost you your account. Use at your own risk.</p>
     </section>
   </main>
 
   <footer>
-    <span>© 2026 Gumicord · MIT License</span>
+    <span>© 2026 GumiCord · EUPL-1.2 License</span>
     <span class="disclaimer">Not affiliated with Discord.</span>
   </footer>
 

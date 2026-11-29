@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gumicord.github.io/sitemap.xml
+Sitemap: https://gumi.azswkhn.f5.si/sitemap.xml

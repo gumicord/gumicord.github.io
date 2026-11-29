@@ -6,6 +6,7 @@
      Priority: explicit choice (saved) > explicit URL > browser language.
      Shared links stay stable: /ja/ never bounces away on its own. */
   var LANG_KEY = "gumicord-site-lang";
+  var SITE = "https://gumi.azswkhn.f5.si/";
   var langSel = document.getElementById("lang-select");
   var isJa = location.pathname.indexOf("/ja/") !== -1;
   function browserLang() {
@@ -21,8 +22,8 @@
   }
   function goLang(lang) {
     var h = location.hash;
-    if (lang === "ja" && !isJa) location.assign("ja/" + h);
-    else if (lang === "en" && isJa) location.assign("../" + h);
+    if (lang === "ja" && !isJa) location.assign(SITE + "ja/" + h);
+    else if (lang === "en" && isJa) location.assign(SITE + h);
   }
   langSel.value = isJa ? "ja" : "en";
   langSel.addEventListener("change", function () {
@@ -37,7 +38,7 @@
       if ((saved === "ja") !== isJa) goLang(saved);
       return;
     }
-    if (!isJa && browserLang() === "ja") goLang("ja");
+    if (!isJa && browserLang() === "ja" && location.hostname === "gumi.azswkhn.f5.si") goLang("ja");
   })();
 
   /* ---------- theme ---------- */
